@@ -1,0 +1,1327 @@
+/* CONFIGURAÇÕES GERAIS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101010;
+  color: #ffffff;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+  width: 100%;
+  min-height: 90px;
+  padding: 15px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #080808;
+  border-bottom: 1px solid #b99a65;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo span {
+  font-size: 42px;
+  font-weight: bold;
+  color: #c9a76a;
+}
+
+.logo h2 {
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #c9a76a;
+}
+
+/* BANNER PRINCIPAL */
+.banner {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("images/fachada-ibr.png") 65% center/cover no-repeat;
+}
+
+.banner-conteudo {
+  max-width: 650px;
+}
+
+.subtitulo {
+  color: #c9a76a;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.banner h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.12;
+    margin-bottom: 24px;
+    max-width: 600px;
+    color: #ffffff;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+
+
+
+.banner-conteudo > p:not(.subtitulo) {
+    color: #eeeeee;
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    max-width: 500px;
+}
+
+
+/* BOTÕES */
+.botao {
+  display: inline-block;
+  padding: 15px 25px;
+  background: #c9a76a;
+  color: #111111;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* SEÇÕES */
+.secao {
+  padding: 85px 8%;
+  text-align: center;
+}
+
+.secao h2 {
+  color: #c9a76a;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.secao p {
+  color: #dddddd;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* CULTOS */
+.cultos {
+  background: #181818;
+}
+
+.cultos-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.culto-card {
+  width: 260px;
+  padding: 35px 20px;
+  background: #222222;
+  border: 1px solid #b99a65;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.culto-card:hover {
+  transform: translateY(-8px);
+}
+
+.culto-card h3 {
+  color: #c9a76a;
+  margin-bottom: 18px;
+}
+
+.culto-card p {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.culto-card span {
+  color: #cccccc;
+}
+
+/* MINISTÉRIOS */
+.ministerios-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.ministerio {
+  padding: 35px 15px;
+  background: #202020;
+  border: 1px solid #b99a65;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.ministerio:hover {
+  background: #c9a76a;
+  color: #111111;
+}
+
+/* CONTATO */
+.contato {
+  background: #181818;
+}
+
+/* RODAPÉ */
+footer {
+  background: #080808;
+  text-align: center;
+  padding: 35px 15px;
+  border-top: 1px solid #b99a65;
+}
+
+footer h3 {
+  color: #c9a76a;
+  margin-bottom: 15px;
+}
+
+footer p {
+  color: #aaaaaa;
+  margin: 8px;
+  font-size: 13px;
+}
+
+/* CELULARES E TABLETS */
+@media (max-width: 768px) {
+  .cabecalho {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .menu {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .banner {
+    min-height: 500px;
+    padding: 50px 7%;
+  }
+
+  .ministerios-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .secao {
+    padding: 60px 6%;
+  }
+}
+
+@media (max-width: 480px) {
+  .ministerios-container {
+    grid-template-columns: 1fr;
+  }
+
+  .menu a {
+    font-size: 12px;
+  }
+}
+
+/* SEÇÃO QUEM SOMOS */
+.sobre {
+  background-color: #101010;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.sobre .container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.destaque {
+  color: #c9a45c;
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.sobre h2 {
+  color: #c9a45c;
+  font-size: 36px;
+  margin: 15px 0 25px;
+  text-transform: uppercase;
+}
+
+.descricao-sobre {
+  color: #eeeeee;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 750px;
+  margin: 0 auto 35px;
+}
+
+.missao,
+.pastores {
+  border: 1px solid #c9a45c;
+  border-radius: 10px;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 650px;
+}
+
+.missao h3,
+.pastores h3 {
+  color: #c9a45c;
+  margin-bottom: 12px;
+}
+
+.missao p,
+.pastores p {
+  color: #ffffff;
+  line-height: 1.7;
+}
+
+/* APRESENTAÇÃO DOS PASTORES */
+.pastores {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 25px;
+  border: 1px solid #c9a45c;
+  border-radius: 12px;
+  text-align: left;
+  background-color: #171717;
+}
+
+.pastores img {
+  width: 280px;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  border: 2px solid #c9a45c;
+}
+
+.pastores-info {
+  flex: 1;
+}
+
+.pastores-info h3 {
+  color: #c9a45c;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.pastores-info p {
+  color: #ffffff;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+@media (max-width: 650px) {
+  .pastores {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .pastores img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+  }
+}
+
+/* APRESENTAÇÃO DOS PASTORES */
+.pastores {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 25px;
+  border: 1px solid #c9a45c;
+  border-radius: 12px;
+  text-align: left;
+  background-color: #171717;
+}
+
+.pastores img {
+  width: 280px;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  border: 2px solid #c9a45c;
+}
+
+.pastores-info {
+  flex: 1;
+}
+
+.pastores-info h3 {
+  color: #c9a45c;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.pastores-info p {
+  color: #ffffff;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+@media (max-width: 650px) {
+  .pastores {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .pastores img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+  }
+}
+
+/* SEÇÃO NOSSOS CULTOS */
+.cultos {
+  background-color: #0b0b0b;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.cultos .container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.cultos h2 {
+  color: #c9a45c;
+  font-size: 36px;
+  margin: 15px 0;
+  text-transform: uppercase;
+}
+
+.subtitulo-cultos {
+  color: #eeeeee;
+  margin-bottom: 40px;
+  font-size: 17px;
+}
+
+.cultos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.culto-card {
+  background: #171717;
+  border: 1px solid #c9a45c;
+  border-radius: 12px;
+  padding: 35px 20px;
+  transition: transform 0.3s ease;
+}
+
+.culto-card:hover {
+  transform: translateY(-8px);
+}
+
+.culto-card h3 {
+  color: #c9a45c;
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+.culto-card .horario {
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.culto-card p:last-child {
+  color: #cccccc;
+}
+
+/* CULTOS NO CELULAR */
+@media (max-width: 700px) {
+  .cultos-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* SEÇÃO DOS MINISTÉRIOS */
+.ministerios {
+  background-color: #101010;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.ministerios .container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.ministerios h2 {
+  color: #c9a45c;
+  font-size: 36px;
+  margin: 15px 0;
+  text-transform: uppercase;
+}
+
+.subtitulo-ministerios {
+  color: #eeeeee;
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 700px;
+  margin: 0 auto 40px;
+}
+
+.ministerios-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.ministerio-card {
+  background-color: #1b1b1b;
+  border: 1px solid #c9a45c;
+  border-radius: 12px;
+  padding: 35px 20px;
+  transition: 0.3s ease;
+}
+
+.ministerio-card:hover {
+  transform: translateY(-7px);
+  background-color: #252525;
+}
+
+.ministerio-card h3 {
+  color: #c9a45c;
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
+.ministerio-card p {
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 800px) {
+  .ministerios-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .ministerios-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* BOTÃO GOOGLE MAPS */
+.botao-mapa {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 13px 28px;
+  background-color: #c9a45c;
+  color: #111111 !important;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.botao-mapa:hover {
+  background-color: #e3c47f;
+  transform: translateY(-3px);
+}
+
+/* SEÇÃO CONTATO */
+.contato {
+  background-color: #0b0b0b;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contato .container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.contato h2 {
+  color: #c9a45c;
+  font-size: 36px;
+  margin: 15px 0 40px;
+}
+
+.contato-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.contato-card {
+  background-color: #1b1b1b;
+  border: 1px solid #c9a45c;
+  border-radius: 12px;
+  padding: 35px 20px;
+}
+
+.contato-card h3 {
+  color: #c9a45c;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.contato-card p {
+  color: #ffffff;
+  line-height: 1.8;
+}
+
+.contato-card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #c9a45c;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.contato-card a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+  .contato-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* CABEÇALHO PROFISSIONAL */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background-color: #080808;
+  border-bottom: 1px solid #c9a45c;
+}
+
+/* NAVEGAÇÃO */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+nav a {
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #c9a45c;
+}
+
+/* MENU EM TELAS PEQUENAS */
+@media (max-width: 650px) {
+  header {
+    padding: 12px 10px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+}
+
+/* FOTOS DOS MINISTÉRIOS */
+
+/* FOTOS DOS MINISTÉRIOS */
+.ministerio-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 650px) {
+    .ministerio-card img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        height: auto;
+        object-fit: contain;
+        background: #111111;
+    }
+}
+
+
+/* RODAPÉ */
+.rodape {
+    background-color: #050505;
+    border-top: 1px solid #c9a45c;
+    padding: 50px 20px 25px;
+    text-align: center;
+}
+
+.rodape-conteudo {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.rodape h2 {
+    color: #c9a45c;
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+
+.nome-igreja {
+    color: #ffffff;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.rodape p {
+    color: #cccccc;
+    line-height: 1.7;
+}
+
+.rodape-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.rodape a {
+    color: #c9a45c;
+    text-decoration: none;
+}
+
+.rodape a:hover {
+    color: #ffffff;
+}
+
+.rodape-linha {
+    height: 1px;
+    background-color: #444;
+    margin: 30px 0 20px;
+}
+
+.rodape .copyright {
+    font-size: 13px;
+}
+.ministerio-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+/* GRADE DOS MINISTÉRIOS */
+.ministerios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.ministerio-card {
+    min-width: 0;
+    overflow: hidden;
+    background: #1b1b1b;
+    border: 1px solid #c9a45c;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+}
+
+.ministerio-card img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.ministerio-card h3 {
+    color: #c9a45c;
+    margin-bottom: 10px;
+}
+
+.ministerio-card p {
+    color: #ffffff;
+}
+
+@media (max-width: 800px) {
+    .ministerios-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .ministerios-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* BANNER WOMEN CONNECT */
+.ministerio-card img[alt*="Women Connect"] {
+    height: 280px;
+    object-fit: contain;
+    background-color: #f5e9e9;
+}
+
+/* BANNER PROFISSIONAL WOMEN CONNECT */
+.ministerio-card img[alt*="Women Connect"] {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    object-position: center;
+    background: #260d1b;
+    border-radius: 10px;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+/* DESTAQUE DO CARTÃO WOMEN CONNECT */
+.ministerio-card:has(img[alt*="Women Connect"]) {
+    background: linear-gradient(145deg, #26101d, #171717);
+    border: 1px solid #c9a45c;
+    box-shadow: 0 5px 20px rgba(201, 164, 92, 0.12);
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.ministerio-card:has(img[alt*="Women Connect"]):hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(201, 164, 92, 0.22);
+}
+
+/* BANNER INTERCESSÃO */
+.ministerio-card img[alt*="Intercessão"] {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    object-position: center;
+    background: #260d1b;
+    border-radius: 10px;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+/* BANNER HOMENS DE VALOR */
+.ministerio-card img[alt*="Homens de Valor"] {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    object-position: center;
+    background: #101010;
+    border-radius: 10px;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+/* PADRONIZAÇÃO DE TODAS AS IMAGENS DOS MINISTÉRIOS */
+.ministerio-card img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    object-position: center;
+    background-color: #111111;
+    border-radius: 8px;
+    padding: 5px;
+    box-sizing: border-box;
+    margin-bottom: 18px;
+}
+
+/* CARTÕES COM ALTURA UNIFORME */
+.ministerio-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 390px;
+}
+
+/* WOMEN CONNECT E INTERCESSÃO */
+.ministerio-card img[alt*="Women Connect"],
+.ministerio-card img[alt*="Intercessão"] {
+    background-color: #260d1b;
+}
+
+/* HOMENS DE VALOR */
+.ministerio-card img[alt*="Homens de Valor"] {
+    background-color: #101010;
+}
+
+/* CELULAR */
+@media (max-width: 550px) {
+    .ministerio-card img {
+        height: 280px;
+    }
+}
+
+/* MENU DE NAVEGAÇÃO IBR */
+header {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    background: #080808;
+    border-bottom: 1px solid rgba(201, 164, 92, 0.65);
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+nav a {
+    position: relative;
+    color: #f5f5f5;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 2px;
+    width: 0;
+    height: 2px;
+    background: #c9a45c;
+    transition: width 0.3s ease;
+}
+
+nav a:hover {
+    color: #c9a45c;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* MENU PARA CELULAR */
+@media (max-width: 650px) {
+    header {
+        padding: 15px 18px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+}
+
+/* DESTAQUE DO TEXTO DO BANNER */
+
+
+
+.banner-conteudo {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 680px;
+    padding: 40px;
+    margin-left: -35px;
+    box-sizing: border-box;
+
+    background: rgba(5, 5, 5, 0.94);
+    border: 1px solid rgba(201, 164, 92, 0.25);
+    border-radius: 12px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 650px) {
+    .banner-conteudo {
+        margin-left: 0;
+        padding: 25px;
+    }
+}
+
+/* BOTÃO SECUNDÁRIO DO BANNER */
+.botao-secundario {
+    display: inline-block;
+    margin-left: 12px;
+    padding: 13px 24px;
+    color: #c9a45c;
+    border: 1px solid #c9a45c;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.botao-secundario:hover {
+    background: #c9a45c;
+    color: #080808;
+}
+
+@media (max-width: 550px) {
+    .botao-secundario {
+        margin: 12px 0 0;
+    }
+}
+
+/* APRESENTAÇÃO DOS PASTORES */
+.pastores {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #181818;
+    border: 1px solid #c9a45c;
+    border-radius: 12px;
+}
+
+.pastores img {
+    width: 280px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid #c9a45c;
+    border-radius: 10px;
+}
+
+.pastores h3 {
+    color: #c9a45c;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.pastores p {
+    color: #eeeeee;
+    line-height: 1.8;
+}
+
+@media (max-width: 650px) {
+    .pastores {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .pastores img {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+/* SEÇÃO DOS PASTORES */
+.pastores {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1050px;
+    margin: 40px auto;
+    padding: 25px;
+    background: linear-gradient(135deg, #191919, #101010);
+    border: 1px solid #c9a45c;
+    border-radius: 18px;
+    box-sizing: border-box;
+}
+
+.pastores img {
+    width: 42%;
+    max-width: 440px;
+    height: 380px;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid #c9a45c;
+    border-radius: 14px;
+    display: block;
+}
+
+.pastores-info {
+    flex: 1;
+}
+
+.pastores-info .destaque {
+    color: #c9a45c;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.pastores-info h3 {
+    color: #c9a45c;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.pastores-info h4 {
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.pastores-info p {
+    color: #eeeeee;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+    .pastores {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .pastores img {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    .pastores-info {
+        text-align: center;
+    }
+}
+
+/* =================================
+   SEÇÃO NOSSOS CULTOS
+================================= */
+
+.cultos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+    max-width: 1050px;
+    margin: 45px auto 20px;
+    align-items: stretch;
+}
+
+.culto-card {
+    background: linear-gradient(145deg, #1c1c1c, #111111);
+    border: 1px solid #c9a45c;
+    border-radius: 14px;
+    padding: 35px 25px;
+    min-height: 260px;
+    box-sizing: border-box;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.culto-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(201, 164, 92, 0.15);
+}
+
+.culto-card h3 {
+    color: #c9a45c;
+    font-size: 21px;
+    margin: 0 0 18px;
+}
+
+.culto-card .horario {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0 0 15px;
+}
+
+.culto-card p:not(.horario) {
+    color: #dddddd;
+    font-size: 19px;
+    line-height: 1.5;
+    margin: 0;
+    max-width: 260px;
+}
+
+/* TABLETS E CELULARES */
+@media (max-width: 800px) {
+    .cultos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 550px) {
+    .cultos-grid {
+        grid-template-columns: 1fr;
+        max-width: 380px;
+    }
+
+    .culto-card {
+        min-height: 220px;
+    }
+}
+
+/* ÍCONES DOS CULTOS */
+.culto-card h3::before {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+/* Domingo */
+.culto-card:nth-child(1) h3::before {
+    content: "☀";
+    color: #c9a45c;
+}
+
+/* Terça-feira */
+.culto-card:nth-child(2) h3::before {
+    content: "🙏";
+}
+
+/* Quinta-feira */
+.culto-card:nth-child(3) h3::before {
+    content: "✦";
+    color: #c9a45c;
+}
+
+/* AJUSTES PARA CELULARES */
+@media (max-width: 650px) {
+
+    header {
+        position: relative;
+        min-height: auto;
+        padding: 15px 12px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 6px 0;
+    }
+
+    .banner {
+        min-height: auto;
+        padding: 65px 18px;
+        background-position: 65% center;
+    }
+
+    .banner-conteudo {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 24px 18px;
+        box-sizing: border-box;
+    }
+
+    .banner h1 {
+        font-size: clamp(32px, 9vw, 42px);
+        line-height: 1.15;
+    }
+
+    .banner-conteudo > p:not(.subtitulo) {
+        font-size: 16px;
+    }
+
+    .botao,
+    .botao-secundario {
+        display: block;
+        width: 100%;
+        margin: 12px 0 0;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
+
+/* LARGURA DOS CARTÕES DE CULTOS NO CELULAR */
+@media (max-width: 550px) {
+
+    .cultos .container {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 18px;
+        box-sizing: border-box;
+    }
+
+    .cultos-grid {
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+        margin: 35px auto 0;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+        box-sizing: border-box;
+    }
+
+    .culto-card {
+        width: 100%;
+        max-width: none;
+        min-height: 230px;
+        margin: 0;
+        box-sizing: border-box;
+    }
+}
