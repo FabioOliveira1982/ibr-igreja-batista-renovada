@@ -1325,3 +1325,108 @@ nav a:hover::after {
         box-sizing: border-box;
     }
 }
+
+/* FORMULÁRIOS IBR */
+.formularios-ibr {
+    background: #101010;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.formularios-ibr .container {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.formularios-ibr h2 {
+    color: #c9a45c;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.formularios-ibr .container > p {
+    color: #eeeeee;
+    margin-bottom: 30px;
+}
+
+.formularios-ibr .destaque {
+    color: #c9a45c;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.formulario-ibr {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #1b1b1b;
+    border: 1px solid #c9a45c;
+    border-radius: 14px;
+    padding: 28px;
+    text-align: left;
+}
+
+.formulario-ibr label {
+    color: #c9a45c;
+    font-weight: 600;
+}
+
+.formulario-ibr input,
+.formulario-ibr textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #555;
+    border-radius: 7px;
+    background: #101010;
+    color: white;
+    font: inherit;
+}
+
+.formulario-ibr button {
+    border: none;
+    border-radius: 7px;
+    padding: 15px;
+    background: #c9a45c;
+    color: #111;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.formulario-ibr button:hover {
+    background: #e2c47e;
+}
+
+.mensagem-sucesso {
+    max-width: 760px;
+    margin: 25px auto;
+    padding: 30px;
+    border: 1px solid #c9a45c;
+    border-radius: 14px;
+    background: #171717;
+    text-align: center;
+}
+
+.mensagem-sucesso h3 {
+    color: #e2c47e;
+}
+
+.mensagem-sucesso p {
+    color: #eeeeee;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .formularios-ibr {
+        padding: 50px 16px;
+    }
+
+    .formulario-ibr {
+        padding: 20px 16px;
+    }
+
+    .formularios-ibr h2 {
+        font-size: 27px;
+    }
+}
